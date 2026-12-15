@@ -1,0 +1,27 @@
+{
+  "name": "puzzle-village",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Puzzle Village — Offline-first medieval tile-linking village builder PWA.",
+  "scripts": {
+    "dev": "vite --port 3004",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build && node scripts/generate-sw.mjs",
+    "preview": "vite preview --port 3004",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
